@@ -7,3 +7,5 @@ Welcome to the wiki pages for the Scenery 1 of the School Projects by
 
 Here you may find technical information on the project, some howtos and any
 other useful information.
+
+[Installation Howto](Installation-Howto)
